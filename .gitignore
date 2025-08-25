@@ -1,0 +1,17 @@
+# Virtual environments
+backend/venv/
+env/
+
+# Environment variables
+*.env
+
+# CSV or sensitive data
+backend/*.csv
+
+# VS Code settings
+.vscode/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
